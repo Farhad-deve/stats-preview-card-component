@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+:root {
+    /* Colors */
+    /* Primary */
+    --navy-950: #090b1aff;
+    --blue-950: #1c1a38ff;
+    --purple-500: #aa5cdbff;
+
+    /* Neutral */
+    --white: #ffffffff;
+    --white-2: #ffffffbf;
+    --white-3: #ffffff99;
+
+    /* Families */
+    --font-f-I: "Inter", sans-serif;
+    --font-f-L-D: "Lexend Deca", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Flex */
+
+.d-flex {
+    display: flex;
+}
+.just-c-center {
+    justify-content: center;
+}
+.just-c-sb {
+    justify-content: space-between;
+}
+.align-i-center {
+    align-items: center;
+}
+.flex-column {
+    flex-direction: column;
+}
+
+/* Gaps  */
+
+.gap-05r {
+    gap: 0.5rem;
+}
+.gap-1r {
+    gap: 1rem;
+}
+.gap-2r {
+    gap: 2rem;
+}
+.gap-3r {
+    gap: 3rem;
+}
+
+/* Paddings */
+
+.s-pad {
+    padding: clamp(1.5rem, 3vw, 3rem) clamp(1rem, 4vw, 3rem);
+}
+
+/* Colors */
+
+.color-w {
+    color: var(--white);
+}
+.color-w-2 {
+    color: var(--white-2);
+}
+.color-w-3 {
+    color: var(--white-3);
+}
+.color-purple-500 {
+    color: var(--purple-500);
+}
+
+/* Typography */
+
+.font-f-I {
+    font-family: var(--font-f-I);
+}
+.font-f-L-D {
+    font-family: var(--font-f-L-D);
+}
+
+.line-height-1-5 {
+    line-height: 1.5;
+}
+
+.lett-sp-1 {
+    letter-spacing: 1px;
+}
+
+/* Positions */
+
+.pos-r {
+    position: relative;
+}
+
+
+/* ---------- ---------- */
+
+body {
+    background-color: var(--navy-950);
+    min-height: 100vh;
+}
+
+main {
+    background-color: var(--blue-950);
+    width: clamp(20rem, 75%, 80%);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+picture::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--purple-500);
+    mix-blend-mode: multiply;
+}
+
+.header-img {
+    height: 100%;
+}
+
+.header-text {
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (max-width: 768px) {
+    .flex-column-mob {
+        flex-direction: column;
+    }
+    main {
+        flex-direction: column-reverse;
+        text-align: center;
+        margin: 2rem auto;
+    }
+    .header-img {
+        width: 100%;
+    }
+    .gap-3r {
+        gap: 2rem;
+    }
+}
